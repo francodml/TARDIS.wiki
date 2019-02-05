@@ -1,0 +1,1 @@
+If you have any questions or suggestions, contact Win#1718 on Discord (you can ping me on the #tardis-support channel on [our Discord](https://discord.gg/ynJnfAa))
