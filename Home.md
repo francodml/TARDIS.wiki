@@ -10,7 +10,7 @@ For all your Rewrite extension needs
 * Short jump flight
 
 # What's new?
-##Control Sequences!
+## Control Sequences!
 The first iteration of Advanced Mode on Steroids (CSequences) is here.
 
 Does it work? Hell yes. Is it buggy? _Hell yes._
