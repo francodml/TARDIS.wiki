@@ -8,8 +8,7 @@ The idea behind them is to provide an easy to use framework for custom advanced 
 ### Sequence File
 
 A CSequence file looks a lot like an interior's parts table, but it has extra steps.
-This file should be saved in the lua/tardis/interiors folder, alongside your interior file.
-
+This file should be saved in the lua/tardis/interiors/sequences folder.
     local Seq = {
         ID = "sequence_example",
         ["starter-control-1"] = {
